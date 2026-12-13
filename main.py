@@ -112,11 +112,18 @@ def function_menu(arr):
         print("4. Строка с максимальной суммой ")
         print("5. Мин среди макс по строкам ")
         print("6. Назад. В главное меню")
-        f_choice = int(input("Пункт: "))
+        try:
+            f_choice = int(input("Пункт: "))
+        except ValueError:
+            print("Введите число от 1 до 6!")
+            continue
         if f_choice == 6:
             break
+        elif 1 <= f_choice <= len(func):
+            func[f_choice - 1](arr)
         else:
-            func[f_choice-6](arr)
+            print("Неверный пункт!")
+
 
 def main():
     rows = 0
