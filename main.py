@@ -121,7 +121,7 @@ def function_menu(arr):
 def main():
     rows = 0
     cols = 0
-	arr=None
+    arr = None
 
     while True:
         print("\n--- ГЛАВНОЕ МЕНЮ ---")
@@ -137,23 +137,24 @@ def main():
             rows, cols = input_size()
         elif choice == "2":
             new_arr = create_matrix(rows, cols)
-	if new_arr is not None:
+            if new_arr is not None:
                 arr = new_arr
         elif choice == "3":
-		if arr is None:
-			print("Сначала создайте массив (пункт 2)!")
-		else:
-            		view_matrix(arr)
+            if arr is None:
+                print("Сначала создайте массив (пункт 2)!")
+            else:
+                view_matrix(arr)
         elif choice == "4":
-		if arr is None:
-			print("Сначала создайте массив (пункт 2)!")
-		else:
-            		function_menu(arr)
+            if arr is None:
+                print("Сначала создайте массив (пункт 2)!")
+            else:
+                function_menu(arr)
         elif choice == "5":
             print("Выход из программы...")
             break
         else:
             print("Неверный пункт!")
+
 
 if __name__ == "__main__":
     main()
